@@ -1,39 +1,37 @@
-[@opd-fe/util](README.md) / Exports
-
 # @opd-fe/util
 
 ## Table of contents
 
 ### Variables
 
-- [base64ToUrl](modules.md#base64tourl)
+- [base64ToUrl](../wiki/Exports#base64tourl-1)
 
 ### Functions
 
-- [base64ToBlob](modules.md#base64toblob)
-- [detectOrientation](modules.md#detectorientation)
-- [getRandomInt](modules.md#getrandomint)
-- [isAndroid](modules.md#isandroid)
-- [isArray](modules.md#isarray)
-- [isCBG](modules.md#iscbg)
-- [isCC](modules.md#iscc)
-- [isDate](modules.md#isdate)
-- [isFunction](modules.md#isfunction)
-- [isGodlike](modules.md#isgodlike)
-- [isIOS](modules.md#isios)
-- [isMiniProgram](modules.md#isminiprogram)
-- [isNumber](modules.md#isnumber)
-- [isObject](modules.md#isobject)
-- [isQQ](modules.md#isqq)
-- [isString](modules.md#isstring)
-- [isUndefined](modules.md#isundefined)
-- [isWeixin](modules.md#isweixin)
-- [isYixin](modules.md#isyixin)
-- [loadScript](modules.md#loadscript)
-- [toDate](modules.md#todate)
-- [typeOf](modules.md#typeof)
-- [useGodlikeJsBridge](modules.md#usegodlikejsbridge)
-- [version](modules.md#version)
+- [base64ToBlob](../wiki/Exports#base64toblob-1)
+- [detectOrientation](../wiki/Exports#detectorientation-1)
+- [getRandomInt](../wiki/Exports#getrandomint-1)
+- [isAndroid](../wiki/Exports#isandroid-1)
+- [isArray](../wiki/Exports#isarray-1)
+- [isCBG](../wiki/Exports#iscbg-1)
+- [isCC](../wiki/Exports#iscc-1)
+- [isDate](../wiki/Exports#isdate-1)
+- [isFunction](../wiki/Exports#isfunction-1)
+- [isGodlike](../wiki/Exports#isgodlike-1)
+- [isIOS](../wiki/Exports#isios-1)
+- [isMiniProgram](../wiki/Exports#isminiprogram-1)
+- [isNumber](../wiki/Exports#isnumber-1)
+- [isObject](../wiki/Exports#isobject-1)
+- [isQQ](../wiki/Exports#isqq-1)
+- [isString](../wiki/Exports#isstring-1)
+- [isUndefined](../wiki/Exports#isundefined-1)
+- [isWeixin](../wiki/Exports#isweixin-1)
+- [isYixin](../wiki/Exports#isyixin-1)
+- [loadScript](../wiki/Exports#loadscript-1)
+- [toDate](../wiki/Exports#todate-1)
+- [typeOf](../wiki/Exports#typeof-1)
+- [useGodlikeJsBridge](../wiki/Exports#usegodlikejsbridge-1)
+- [version](../wiki/Exports#version-1)
 
 ## Variables
 

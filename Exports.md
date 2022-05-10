@@ -2,9 +2,9 @@
 
 ## Table of contents
 
-### Variables
+### Namespaces
 
-- [base64ToUrl](../wiki/Exports#base64tourl-1)
+- [base64ToUrl](../wiki/base64ToUrl)
 
 ### Functions
 
@@ -33,25 +33,6 @@
 - [useGodlikeJsBridge](../wiki/Exports#usegodlikejsbridge-1)
 - [version](../wiki/Exports#version-1)
 
-## Variables
-
-### base64ToUrl
-
-• **base64ToUrl**: `Object`
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `decode` | (`base64`: `string`, `encoding`: `BufferEncoding`) => `string` |
-| `encode` | (`str`: `string`, `encoding`: `BufferEncoding`) => `string` |
-| `escape` | (`base64`: `string`) => `string` |
-| `unescape` | (`base64URL`: `string`) => `string` |
-
-#### Defined in
-
-tool/base64-url.ts:58
-
 ## Functions
 
 ### base64ToBlob
@@ -59,12 +40,16 @@ tool/base64-url.ts:58
 ▸ **base64ToBlob**(`base64`, `mimeType`): `Blob`
 
 将 base64 格式字符串转换为 blob
-参考1 [base64toblob](https://github.com/miguelmota/base64toblob)
-参考2 [Blob from DataURL](https://stackoverflow.com/questions/12168909/blob-from-dataurl)
+
+参考1：[base64toblob](https://github.com/miguelmota/base64toblob)
+
+参考2：[Blob from DataURL](https://stackoverflow.com/questions/12168909/blob-from-dataurl)
 
 **`example`**
+```js
 // return '<div>dom</div>'
 base64ToBlob('PGRpdj5kb208L2Rpdj4=', 'text/html').text()
+```
 
 #### Parameters
 
@@ -79,7 +64,7 @@ base64ToBlob('PGRpdj5kb208L2Rpdj4=', 'text/html').text()
 
 #### Defined in
 
-tool/base64-to-blob.ts:12
+tool/base64-to-blob.ts:16
 
 ___
 
@@ -87,11 +72,13 @@ ___
 
 ▸ **detectOrientation**(): ``"portrait"`` \| ``"landscape"``
 
-检测当前屏幕方向，实现细节看[探讨判断横竖屏的最佳实现](https://aotu.io/notes/2017/01/31/detect-orientation/)
+检测当前屏幕方向，实现细节请查阅[探讨判断横竖屏的最佳实现](https://aotu.io/notes/2017/01/31/detect-orientation/)
 
 **`example`**
+```js
 // return 'portrait' or 'landscape'
 detectOrientation();
+```
 
 #### Returns
 
@@ -101,7 +88,7 @@ detectOrientation();
 
 #### Defined in
 
-tool/detect-orientation.ts:12
+tool/detect-orientation.ts:13
 
 ___
 
@@ -112,12 +99,16 @@ ___
 获取随机整数
 
 **`example`**
+```js
 // return 3
 getRandomInt(5);
+```
 
 **`example`**
+```js
 // return 54
 getRandomInt(10, 100);
+```
 
 #### Parameters
 
@@ -132,7 +123,7 @@ getRandomInt(10, 100);
 
 #### Defined in
 
-tool/get-random-int.ts:14
+tool/get-random-int.ts:17
 
 ___
 
@@ -143,7 +134,9 @@ ___
 判断是否为 Android 系统
 
 **`example`**
+```js
 isAndroid();
+```
 
 #### Returns
 
@@ -151,7 +144,7 @@ isAndroid();
 
 #### Defined in
 
-env/is-android.ts:11
+env/is-android.ts:13
 
 ___
 
@@ -162,8 +155,10 @@ ___
 是否 Array
 
 **`example`**
+```js
 // return true
 isArray([]);
+```
 
 #### Parameters
 
@@ -177,7 +172,7 @@ obj is any[]
 
 #### Defined in
 
-tool/is-array.ts:12
+tool/is-array.ts:13
 
 ___
 
@@ -188,7 +183,9 @@ ___
 判断是否为藏宝阁客户端
 
 **`example`**
+```js
 isCBG();
+```
 
 #### Returns
 
@@ -196,7 +193,7 @@ isCBG();
 
 #### Defined in
 
-env/is-cbg.ts:11
+env/is-cbg.ts:13
 
 ___
 
@@ -207,7 +204,9 @@ ___
 判断是否为 CC 客户端
 
 **`example`**
+```js
 isCC();
+```
 
 #### Returns
 
@@ -215,7 +214,7 @@ isCC();
 
 #### Defined in
 
-env/is-cc.ts:13
+env/is-cc.ts:15
 
 ___
 
@@ -241,7 +240,7 @@ obj is Date
 
 #### Defined in
 
-tool/is-date.ts:12
+tool/is-date.ts:11
 
 ___
 
@@ -252,8 +251,10 @@ ___
 是否 Function
 
 **`example`**
+```js
 // return true
 isFunction(function() {});
+```
 
 #### Parameters
 
@@ -267,7 +268,7 @@ obj is Function
 
 #### Defined in
 
-tool/is-function.ts:12
+tool/is-function.ts:13
 
 ___
 
@@ -278,7 +279,9 @@ ___
 判断是否为大神客户端
 
 **`example`**
+```js
 isGodlike();
+```
 
 #### Returns
 
@@ -286,7 +289,7 @@ isGodlike();
 
 #### Defined in
 
-env/is-godlike.ts:11
+env/is-godlike.ts:13
 
 ___
 
@@ -297,7 +300,9 @@ ___
 判断是否为 iOS 系统
 
 **`example`**
+```js
 isIOS();
+```
 
 #### Returns
 
@@ -305,7 +310,7 @@ isIOS();
 
 #### Defined in
 
-env/is-ios.ts:11
+env/is-ios.ts:13
 
 ___
 
@@ -316,7 +321,9 @@ ___
 判断是否为小程序环境
 
 **`example`**
+```js
 isMiniProgram();
+```
 
 #### Returns
 
@@ -324,7 +331,7 @@ isMiniProgram();
 
 #### Defined in
 
-env/is-mini-program.ts:17
+env/is-mini-program.ts:19
 
 ___
 
@@ -335,8 +342,10 @@ ___
 是否 Number
 
 **`example`**
+```js
 // return true
 isNumber(1);
+```
 
 #### Parameters
 
@@ -350,7 +359,7 @@ obj is number
 
 #### Defined in
 
-tool/is-number.ts:12
+tool/is-number.ts:14
 
 ___
 
@@ -361,8 +370,10 @@ ___
 是否 Object
 
 **`example`**
+```js
 // return true
 isObject({});
+```
 
 #### Parameters
 
@@ -376,7 +387,7 @@ obj is object
 
 #### Defined in
 
-tool/is-object.ts:12
+tool/is-object.ts:14
 
 ___
 
@@ -387,7 +398,9 @@ ___
 判断是否为手机 QQ
 
 **`example`**
+```js
 isQQ();
+```
 
 #### Returns
 
@@ -395,7 +408,7 @@ isQQ();
 
 #### Defined in
 
-env/is-qq.ts:11
+env/is-qq.ts:13
 
 ___
 
@@ -406,8 +419,10 @@ ___
 是否 string
 
 **`example`**
+```js
 // return true
 isString('string');
+```
 
 #### Parameters
 
@@ -421,7 +436,7 @@ obj is string
 
 #### Defined in
 
-tool/is-string.ts:12
+tool/is-string.ts:14
 
 ___
 
@@ -432,8 +447,10 @@ ___
 是否 undefined
 
 **`example`**
+```js
 // return true
 isUndefined();
+```
 
 #### Parameters
 
@@ -447,7 +464,7 @@ obj is undefined
 
 #### Defined in
 
-tool/is-undefined.ts:12
+tool/is-undefined.ts:14
 
 ___
 
@@ -458,7 +475,9 @@ ___
 判断是否为微信
 
 **`example`**
+```js
 isWeixin();
+```
 
 #### Returns
 
@@ -466,7 +485,7 @@ isWeixin();
 
 #### Defined in
 
-env/is-weixin.ts:11
+env/is-weixin.ts:13
 
 ___
 
@@ -477,7 +496,9 @@ ___
 判断是否为易信
 
 **`example`**
+```js
 isYixin();
+```
 
 #### Returns
 
@@ -485,7 +506,7 @@ isYixin();
 
 #### Defined in
 
-env/is-yixin.ts:11
+env/is-yixin.ts:13
 
 ___
 
@@ -496,18 +517,22 @@ ___
 动态加载脚本
 
 **`example`**
+```js
 loadScript('https://example.com/foo.js', function(error, script) {
   if (error === null) {
     // do something
   }
 });
+```
 
 **`example`**
+```js
 loadScript('https://example.com/bar.js', {async: true, attrs: {crossorigin: 'anonymous'}}, function(error, script) {
   if (error === null) {
     // do something
   }
 });
+```
 
 #### Parameters
 
@@ -523,7 +548,7 @@ loadScript('https://example.com/bar.js', {async: true, attrs: {crossorigin: 'ano
 
 #### Defined in
 
-tool/load-script.ts:41
+tool/load-script.ts:45
 
 ___
 
@@ -534,12 +559,16 @@ ___
 转换为 Date 对象，对 Safari 进行了兼容
 
 **`example`**
+```js
 // return new Date('2017/08/08')
 toDate('2017-08-08');
+```
 
 **`example`**
+```js
 // return new Date(1599208319397);
 toDate(1599208319397);
+```
 
 #### Parameters
 
@@ -553,7 +582,7 @@ toDate(1599208319397);
 
 #### Defined in
 
-tool/to-date.ts:13
+tool/to-date.ts:17
 
 ___
 
@@ -564,28 +593,40 @@ ___
 获取对象类型
 
 **`example`**
+```js
 // return 'array'
 typeOf([]);
+```
 
 **`example`**
+```js
 // return 'string'
 typeOf('');
+```
 
 **`example`**
+```js
 // return 'object'
 typeOf({});
+```
 
 **`example`**
+```js
 // return 'number'
 typeOf(NaN);
+```
 
 **`example`**
+```js
 // return 'function'
 typeOf(function() {});
+```
 
 **`example`**
+```js
 // return 'regexp'
 typeOf(/regular_expression/);
+```
 
 #### Parameters
 
@@ -601,7 +642,7 @@ typeOf(/regular_expression/);
 
 #### Defined in
 
-tool/type-of.ts:25
+tool/type-of.ts:37
 
 ___
 
@@ -612,6 +653,7 @@ ___
 大神客户端和 WebView 通讯桥接
 
 **`example`**
+```js
 useGodlikeJsBridge(function(jsBridge) {
   jsBridge.callHandler('handler', { params: {} }, function(data) {
    if (data.code === 200) {
@@ -621,6 +663,7 @@ useGodlikeJsBridge(function(jsBridge) {
    }
   });
 });
+```
 
 #### Parameters
 
@@ -634,7 +677,7 @@ useGodlikeJsBridge(function(jsBridge) {
 
 #### Defined in
 
-tool/use-godlike-js-bridge.ts:51
+tool/use-godlike-js-bridge.ts:53
 
 ___
 
@@ -655,24 +698,34 @@ ___
 **`prop`** {Function} lt  - 小于对比版本号
 
 **`example`**
+```js
 // return true
 version('1.0.1').gte('1.0.1');
+```
 
 **`example`**
+```js
 // return true
 version('1.0.1').gt('1.0');
+```
 
 **`example`**
+```js
 // return true
 version('1.0.0').eq('1.0');
+```
 
 **`example`**
+```js
 // return true
 version('1.0.0').lte('1.0');
+```
 
 **`example`**
+```js
 // return true
 version('1').lt('1.0.1');
+```
 
 #### Parameters
 
@@ -688,4 +741,4 @@ version('1').lt('1.0.1');
 
 #### Defined in
 
-tool/version.ts:83
+tool/version.ts:93
